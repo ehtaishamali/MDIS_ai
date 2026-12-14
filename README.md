@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cognate AI
 
 ## Authentication setup
@@ -69,3 +70,6 @@ The HAPI FHIR server is optional and is not started by the default Compose comma
 Email recovery and invitation delivery use `EMAIL_PROVIDER`, `EMAIL_FROM`, and the selected provider's environment variables: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER` (or legacy `SMTP_USERNAME`), `SMTP_PASSWORD`, `SMTP_STARTTLS`; `RESEND_API_KEY`; or `SENDGRID_API_KEY`. Delivery timeout and retry settings are `EMAIL_SEND_TIMEOUT_SECONDS`, `EMAIL_RETRY_ATTEMPTS`, and `EMAIL_RETRY_BACKOFF_SECONDS`. The app does not expose action links in API responses. Console link delivery is for explicit local development only.
 
 See [the security threat model](docs/security/threat-model.md) and [the operations runbook](docs/security/operations-runbook.md) for control coverage, recovery procedures, and residual risks.
+=======
+# MDIS_ai
+>>>>>>> origin/main
